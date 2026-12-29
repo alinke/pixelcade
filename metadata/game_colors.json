@@ -1,21 +1,426 @@
 {
   "_about": "A game's (or console's) colors for Smart Lights and Pulse's strip effects, read by pixelweb (server/game_colors.go). Keys: games \"<console>/<rom>\" in lower case (arcade games may use mame/<rom>), consoles by folder name. One or two colors: \"#rrggbb\" or \"white\". Games not listed take their marquee's colors.",
   "games": {
+    "mame/005": [
+      "#ffff00"
+    ],
+    "mame/1941": [
+      "#ff0000"
+    ],
     "mame/1942": [
       "#ffd700",
       "#ff0000"
+    ],
+    "mame/1943": [
+      "#ff0b05"
+    ],
+    "mame/1943kai": [
+      "#ffb809"
+    ],
+    "mame/1944": [
+      "#ff0000"
+    ],
+    "mame/1945kiii": [
+      "#264fff"
+    ],
+    "mame/19xx": [
+      "#ff0000",
+      "#266bff"
+    ],
+    "mame/720": [
+      "#ffee09"
+    ],
+    "mame/88games": [
+      "#26b4ff",
+      "#ff262c"
+    ],
+    "mame/aburner2": [
+      "#ff2e04",
+      "#ffea26"
+    ],
+    "mame/airduel": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/ajax": [
+      "#ff0000",
+      "#1fff37"
+    ],
+    "mame/alcon": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/aliens": [
+      "#0000ff",
+      "#00ffff"
+    ],
+    "mame/altbeast": [
+      "#ff0403"
+    ],
+    "mame/amidar": [
+      "#ffff00",
+      "#2661ff"
+    ],
+    "mame/aodk": [
+      "#ff4226"
+    ],
+    "mame/aof": [
+      "#ff0000",
+      "#0400ff"
+    ],
+    "mame/aof2": [
+      "#ff0000",
+      "#0300ff"
+    ],
+    "mame/aof3": [
+      "#ff1300"
+    ],
+    "mame/arkanoid": [
+      "#ff0000",
+      "#0000ff"
+    ],
+    "mame/armora": [
+      "#fff300"
+    ],
+    "mame/armwar": [
+      "#ff0000"
+    ],
+    "mame/armwrest": [
+      "#0000ff"
+    ],
+    "mame/astdelux": [
+      "#ff5901"
+    ],
+    "mame/asterix": [
+      "#ff0000"
+    ],
+    "mame/asteroid": [
+      "#fffa00",
+      "#ff0014"
+    ],
+    "mame/asteroid1": [
+      "#fffa00",
+      "#ff0014"
+    ],
+    "mame/astinvad": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/aurail": [
+      "#26ceff"
+    ],
+    "mame/avengers": [
+      "#0000ff"
+    ],
+    "mame/avsp": [
+      "#ff0000"
+    ],
+    "mame/baddudes": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/bankp": [
+      "#ffb800"
+    ],
+    "mame/baraduke": [
+      "#ff0000",
+      "#00ff00"
+    ],
+    "mame/batcir": [
+      "#1a0bff"
+    ],
+    "mame/batman": [
+      "#ff5600",
+      "#29ff07"
+    ],
+    "mame/batsugun": [
+      "#ff2f00"
+    ],
+    "mame/bbakraid": [
+      "#ff3c26"
+    ],
+    "mame/berzerk": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "mame/bigtwin": [
+      "#0000ff"
+    ],
+    "mame/bionicc": [
+      "#23a6ff",
+      "#ffbc00"
+    ],
+    "mame/bladestl": [
+      "#ff262b"
+    ],
+    "mame/blazer": [
+      "#ffa804"
+    ],
+    "mame/blazstar": [
+      "#ff7216",
+      "#2696ff"
+    ],
+    "mame/blitz": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "mame/block": [
+      "#0000ff",
+      "#ffff00"
+    ],
+    "mame/blockout": [
+      "#029dff"
+    ],
+    "mame/bloodstm": [
+      "#00ffff",
+      "#ff0000"
+    ],
+    "mame/bloxeed": [
+      "#ff2683"
+    ],
+    "mame/blstroid": [
+      "#3026ff",
+      "#ff26f3"
+    ],
+    "mame/bm1stmix": [
+      "#2654ff",
+      "#ffc526"
+    ],
+    "mame/bmaster": [
+      "#ffe200"
+    ],
+    "mame/bodyslam": [
+      "#2676ff",
+      "#ffaf26"
+    ],
+    "mame/bombjack": [
+      "#ff0000",
+      "#fc20ff"
+    ],
+    "mame/bonzeadv": [
+      "#ff9b05"
+    ],
+    "mame/boogwing": [
+      "#ffa326"
+    ],
+    "mame/bosco": [
+      "#ff2910"
+    ],
+    "mame/breakrev": [
+      "#ff2a06"
+    ],
+    "mame/bstars": [
+      "#fff913"
+    ],
+    "mame/bstars2": [
+      "#ff441e"
+    ],
+    "mame/bublbob2": [
+      "#ff00ff",
+      "#0000ff"
+    ],
+    "mame/bublbobl": [
+      "#ffff00",
+      "#ff00ff"
+    ],
+    "mame/buckrog": [
+      "#ffff00",
+      "#ff6203"
+    ],
+    "mame/bucky": [
+      "#ff0659",
+      "#fff500"
+    ],
+    "mame/burningf": [
+      "#ff2514"
+    ],
+    "mame/bzone": [
+      "#ff0000",
+      "#00ffff"
+    ],
+    "mame/cadash": [
+      "#ff0000",
+      "#ffd100"
+    ],
+    "mame/calspeed": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/captaven": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/captcomm": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "mame/carnival": [
+      "#ffff00"
+    ],
+    "mame/cawing": [
+      "#ffa909",
+      "#2292ff"
     ],
     "mame/centiped": [
       "#00cc00",
       "#ff8000"
     ],
+    "mame/chasehq": [
+      "#ff1607",
+      "#0000ff"
+    ],
+    "mame/chelnov": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/choplift": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/chqflag": [
+      "#ff0000"
+    ],
+    "mame/circusc": [
+      "#ff007f"
+    ],
+    "mame/cmanhat": [
+      "#00ffff",
+      "#ff0000"
+    ],
+    "mame/cninja": [
+      "#ffe124",
+      "#68ff26"
+    ],
+    "mame/columns": [
+      "#1b7bff",
+      "#ff751c"
+    ],
+    "mame/combatsc": [
+      "#ffff00",
+      "#ff0200"
+    ],
     "mame/commando": [
       "#ffff00",
       "#4c8c2b"
     ],
+    "mame/congo": [
+      "#ceff26"
+    ],
+    "mame/contcirc": [
+      "#0848ff",
+      "#ff0000"
+    ],
+    "mame/contra": [
+      "#ff4726",
+      "#2691ff"
+    ],
+    "mame/cosmccop": [
+      "white"
+    ],
+    "mame/crimfght": [
+      "#ff0c00",
+      "#fffc00"
+    ],
+    "mame/crush": [
+      "#fffb0d"
+    ],
+    "mame/crusnusa": [
+      "#ff0000",
+      "#0000ff"
+    ],
+    "mame/csclub": [
+      "#a126ff",
+      "#fff504"
+    ],
+    "mame/cyberlip": [
+      "#ff0000"
+    ],
+    "mame/cybots": [
+      "#ffa303",
+      "#dd03ff"
+    ],
+    "mame/dadandrn": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/daioh": [
+      "#ff0c0c",
+      "#ffff00"
+    ],
+    "mame/darius": [
+      "#26a7ff"
+    ],
+    "mame/darius2": [
+      "#ffd700",
+      "#ff271a"
+    ],
+    "mame/dariusg": [
+      "#01a8ff",
+      "#00ff88"
+    ],
+    "mame/dassault": [
+      "#ffa000"
+    ],
+    "mame/daytona": [
+      "#ff0000"
+    ],
+    "mame/dbreed": [
+      "#ffa900"
+    ],
+    "mame/ddcrew": [
+      "#ff0000"
+    ],
+    "mame/ddonpach": [
+      "#ff4426",
+      "#2679ff"
+    ],
+    "mame/ddp3": [
+      "#ff3904"
+    ],
     "mame/ddragon": [
       "#ffaa00",
       "#00a040"
+    ],
+    "mame/ddragon2": [
+      "#ffd626",
+      "#007eff"
+    ],
+    "mame/ddsom": [
+      "#8aff26",
+      "#ff151e"
+    ],
+    "mame/ddtod": [
+      "#ff151e"
+    ],
+    "mame/deathsml": [
+      "#4e15ff"
+    ],
+    "mame/defender": [
+      "#fff400",
+      "#ff0009"
+    ],
+    "mame/depthch": [
+      "#26dfff",
+      "#1f2bff"
+    ],
+    "mame/dfeveron": [
+      "#269dff",
+      "#ff26ad"
+    ],
+    "mame/digdug": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "mame/digdug2": [
+      "#ff3a09",
+      "#9eff26"
+    ],
+    "mame/digger": [
+      "#ffe804"
+    ],
+    "mame/dino": [
+      "#ff0000",
+      "#0065ff"
     ],
     "mame/dkong": [
       "#ff0000",
@@ -25,53 +430,1625 @@
       "#ff0000",
       "#00b080"
     ],
+    "mame/dkong3b": [
+      "#26ffe6"
+    ],
+    "mame/dkong3j": [
+      "#26ffe7",
+      "#ffe400"
+    ],
+    "mame/dkongjr": [
+      "#ff0000"
+    ],
+    "mame/dogyuun": [
+      "#ff331a"
+    ],
+    "mame/donpachi": [
+      "#2668ff"
+    ],
     "mame/dotron": [
       "#00a0ff",
       "#ff0000"
+    ],
+    "mame/dragnblz": [
+      "#ff4b20"
+    ],
+    "mame/dsmbl": [
+      "#4e15ff"
+    ],
+    "mame/dspirit": [
+      "#00ffae",
+      "#b6ff00"
+    ],
+    "mame/ecofghtr": [
+      "#ffff00",
+      "#ff241f"
+    ],
+    "mame/edrandy": [
+      "#ff1900",
+      "#ffe102"
+    ],
+    "mame/elevator": [
+      "#ffff00",
+      "#ff3200"
+    ],
+    "mame/elim4": [
+      "#26ff26"
+    ],
+    "mame/enduror": [
+      "#0099ff",
+      "#ff580a"
+    ],
+    "mame/esb": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/espgal": [
+      "#09ffd6",
+      "#024cff"
+    ],
+    "mame/espgal2": [
+      "#fff426",
+      "#3226ff"
+    ],
+    "mame/esprade": [
+      "#26ffaa"
+    ],
+    "mame/eswat": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/exedexes": [
+      "#26a3ff",
+      "#3826ff"
+    ],
+    "mame/exerion": [
+      "#ffcd00"
+    ],
+    "mame/fantasy": [
+      "#ffff00",
+      "#00ff00"
+    ],
+    "mame/fatfursp": [
+      "#ff4600"
+    ],
+    "mame/fatfury1": [
+      "#ff4600"
+    ],
+    "mame/fatfury2": [
+      "#ff4500"
+    ],
+    "mame/fatfury3": [
+      "#ff4300"
+    ],
+    "mame/feversos": [
+      "#ffaa00",
+      "#26efff"
+    ],
+    "mame/ffight": [
+      "#ff2400",
+      "#ffed00"
+    ],
+    "mame/ffightu": [
+      "#ff1300",
+      "#0452ff"
+    ],
+    "mame/finalizr": [
+      "#ff0000"
+    ],
+    "mame/fireshrk": [
+      "#ff0000"
+    ],
+    "mame/flicky": [
+      "#ff2323"
     ],
     "mame/frogger": [
       "#00d000",
       "#ffff00"
     ],
+    "mame/frogs": [
+      "#68ff26"
+    ],
+    "mame/fstarfrc": [
+      "#ffaf1f"
+    ],
+    "mame/funkyjet": [
+      "#fff000"
+    ],
+    "mame/futspy": [
+      "#ff2d26"
+    ],
+    "mame/gaiapols": [
+      "#26fffd"
+    ],
+    "mame/gaiden": [
+      "#ff7e00"
+    ],
+    "mame/galaga": [
+      "#00d000",
+      "#ff0000"
+    ],
+    "mame/galaga3": [
+      "#ff0000",
+      "#26c1ff"
+    ],
+    "mame/galaga88": [
+      "#ff7d1f"
+    ],
+    "mame/galaxian": [
+      "#ff070c",
+      "#2044ff"
+    ],
+    "mame/galaxyfg": [
+      "#ff070c",
+      "#2044ff"
+    ],
+    "mame/gallop": [
+      "#ffd01c",
+      "#2690ff"
+    ],
+    "mame/galpanic": [
+      "#ff00ff"
+    ],
+    "mame/gaplus": [
+      "#ff0000",
+      "#26c1ff"
+    ],
+    "mame/garou": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/gaunt2": [
+      "#ff5500"
+    ],
+    "mame/gauntlet": [
+      "#bbff00",
+      "#00f0ff"
+    ],
+    "mame/gberet": [
+      "#fff826",
+      "#2669ff"
+    ],
+    "mame/gemini": [
+      "#ffe708"
+    ],
+    "mame/getstar": [
+      "#fffd16",
+      "#268aff"
+    ],
+    "mame/ghostb": [
+      "#ff0000"
+    ],
+    "mame/ghouls": [
+      "#ff0000",
+      "#265cff"
+    ],
+    "mame/gigawing": [
+      "#ff1a46"
+    ],
+    "mame/glfgreat": [
+      "#0f4bff"
+    ],
+    "mame/gng": [
+      "#2682ff",
+      "#ff0000"
+    ],
+    "mame/goldnaxe": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/gorf": [
+      "#ffff00",
+      "#ff0100"
+    ],
+    "mame/gotcha": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/gradius": [
+      "#ffe926",
+      "#ff0000"
+    ],
+    "mame/gradius2": [
+      "#0600ff",
+      "#ff3222"
+    ],
+    "mame/gradius3": [
+      "#ff0054"
+    ],
+    "mame/gravitar": [
+      "#ff0000"
+    ],
+    "mame/grindstm": [
+      "#ff0000"
+    ],
+    "mame/grobda": [
+      "#00ffff",
+      "#ff0100"
+    ],
+    "mame/growl": [
+      "#ffed26"
+    ],
+    "mame/gryzor": [
+      "#ff2400",
+      "#00ffff"
+    ],
+    "mame/gunbird": [
+      "#0000ff"
+    ],
+    "mame/gunbird2": [
+      "#ffd31e",
+      "#0000ff"
+    ],
+    "mame/gunforc2": [
+      "#ffbd26"
+    ],
+    "mame/gunforce": [
+      "#26bdff"
+    ],
+    "mame/gunsmoke": [
+      "#ff3a00"
+    ],
+    "mame/guwange": [
+      "#ff5c26"
+    ],
+    "mame/gyruss": [
+      "#03abff"
+    ],
+    "mame/hangon": [
+      "#00cbff",
+      "#0522ff"
+    ],
+    "mame/hangonjr": [
+      "#0a41ff",
+      "#ff5a00"
+    ],
+    "mame/hbarrel": [
+      "#fffc13"
+    ],
+    "mame/hcastle": [
+      "#ff1111"
+    ],
+    "mame/headon": [
+      "#ff0000"
+    ],
+    "mame/headon2": [
+      "#ff1405",
+      "#ffee05"
+    ],
+    "mame/heiankyo": [
+      "#269aff"
+    ],
+    "mame/hellfire": [
+      "#ff0000"
+    ],
+    "mame/hharry": [
+      "#ff0000",
+      "#0000ff"
+    ],
+    "mame/higemaru": [
+      "#ff2f00",
+      "#26c5ff"
+    ],
+    "mame/hiimpact": [
+      "#ff4f01"
+    ],
+    "mame/hook": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/hsf2": [
+      "#ff6314"
+    ],
+    "mame/hyperspt": [
+      "#26f7ff",
+      "#ff3622"
+    ],
+    "mame/hyprolym": [
+      "#ff3b26"
+    ],
+    "mame/ibara": [
+      "#267eff"
+    ],
+    "mame/ichir": [
+      "#ff6203"
+    ],
+    "mame/imgfight": [
+      "#ffff01",
+      "#04f9ff"
+    ],
+    "mame/indytemp": [
+      "#ff8623"
+    ],
+    "mame/inthunt": [
+      "#ff1a00"
+    ],
     "mame/invaders": [
       "#00ff00",
       "#ff2020"
+    ],
+    "mame/invinco": [
+      "#00ff00",
+      "#ff0000"
+    ],
+    "mame/ironhors": [
+      "#ff450a",
+      "#269fff"
+    ],
+    "mame/jackal": [
+      "#ffcb15"
+    ],
+    "mame/jailbrek": [
+      "#ff1e14"
+    ],
+    "mame/jojo": [
+      "#ff0000"
+    ],
+    "mame/jojoba": [
+      "#262fff",
+      "#ff26fe"
+    ],
+    "mame/journey": [
+      "#ff3900",
+      "#fff800"
     ],
     "mame/joust": [
       "#ffff00",
       "#00a0ff"
     ],
+    "mame/jrpacman": [
+      "#ffdf26"
+    ],
+    "mame/jumpbug": [
+      "#ff0000",
+      "#00ffff"
+    ],
+    "mame/jungler": [
+      "#ff2726"
+    ],
+    "mame/kangaroo": [
+      "#008aff"
+    ],
+    "mame/karnov": [
+      "#ffb80d"
+    ],
+    "mame/kchamp": [
+      "#21b7ff",
+      "#ff0606"
+    ],
+    "mame/kicker": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/kidniki": [
+      "#69ff01",
+      "#2639ff"
+    ],
+    "mame/kingdmgp": [
+      "#ffd526"
+    ],
+    "mame/kinst": [
+      "#ff2626"
+    ],
+    "mame/kinst2": [
+      "#ff0100",
+      "#ffff26"
+    ],
+    "mame/kizuna": [
+      "#ff3c26"
+    ],
+    "mame/knights": [
+      "#2680ff"
+    ],
+    "mame/kod": [
+      "#00c6ff",
+      "#ff6500"
+    ],
+    "mame/kof2000": [
+      "#ff220e",
+      "#1048ff"
+    ],
+    "mame/kof2001": [
+      "#ff2d0b",
+      "#127dff"
+    ],
+    "mame/kof2002": [
+      "#1591ff",
+      "#ff060e"
+    ],
+    "mame/kof2003": [
+      "#57ff13",
+      "#ff1f0e"
+    ],
+    "mame/kof94": [
+      "#ff010f",
+      "#101dff"
+    ],
+    "mame/kof95": [
+      "#1000ff",
+      "#ff230c"
+    ],
+    "mame/kof96": [
+      "#ff040e",
+      "#6000ff"
+    ],
+    "mame/kof97": [
+      "#ffb610",
+      "#2664ff"
+    ],
+    "mame/kof98": [
+      "#ffd311",
+      "#0002ff"
+    ],
+    "mame/kof99": [
+      "#ff450a",
+      "#2664ff"
+    ],
+    "mame/konamigt": [
+      "#1295ff"
+    ],
+    "mame/kungfum": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/lastblad": [
+      "#ff0800",
+      "#0000ff"
+    ],
+    "mame/lastbld2": [
+      "#ff2b00",
+      "#ae26ff"
+    ],
+    "mame/ldrun": [
+      "#ffc925"
+    ],
+    "mame/ldrun4": [
+      "#ffc925"
+    ],
+    "mame/legend": [
+      "#ff02ff"
+    ],
+    "mame/lethalen": [
+      "#0a89ff"
+    ],
+    "mame/lethalth": [
+      "#ff5810"
+    ],
+    "mame/lgtnfght": [
+      "#26aeff",
+      "#ffce26"
+    ],
+    "mame/liblrabl": [
+      "#5cff26",
+      "#26cdff"
+    ],
+    "mame/lifefrce": [
+      "#26ffff"
+    ],
+    "mame/llander": [
+      "#ff2400"
+    ],
+    "mame/locomotn": [
+      "#ffec12"
+    ],
+    "mame/lotlot": [
+      "#ff1513",
+      "#ffe91c"
+    ],
+    "mame/lresort": [
+      "#006cff"
+    ],
+    "mame/lwings": [
+      "#ff5200"
+    ],
+    "mame/mace": [
+      "#ffd700"
+    ],
+    "mame/magdrop3": [
+      "#3626ff",
+      "#ffaa26"
+    ],
+    "mame/mainevt": [
+      "#ffcc1a"
+    ],
+    "mame/majtitle": [
+      "#269eff",
+      "#ffb126"
+    ],
+    "mame/mappy": [
+      "#ff2e00",
+      "#ffff00"
+    ],
+    "mame/marble": [
+      "#3f00ff"
+    ],
     "mame/mario": [
       "#ff0000",
       "#00b000"
+    ],
+    "mame/matrim": [
+      "#ff3b24"
+    ],
+    "mame/mbomberj": [
+      "#1d77ff"
+    ],
+    "mame/megaman": [
+      "#25f4ff",
+      "#2c26ff"
+    ],
+    "mame/megaman2": [
+      "#ff0000"
+    ],
+    "mame/megazone": [
+      "#266fff"
+    ],
+    "mame/mercs": [
+      "#ff2204"
+    ],
+    "mame/metamrph": [
+      "#ffb21b"
+    ],
+    "mame/midres": [
+      "#ff0900",
+      "#ffd800"
+    ],
+    "mame/mikie": [
+      "#ff8826"
+    ],
+    "mame/milliped": [
+      "#ff1a26",
+      "#ffd026"
+    ],
+    "mame/missile": [
+      "#ff5d00"
+    ],
+    "mame/mjleague": [
+      "#ffff00",
+      "#ff0000"
     ],
     "mame/mk": [
       "#ffcc00",
       "#00a040"
     ],
+    "mame/mk2": [
+      "#ff1e02"
+    ],
+    "mame/mk3": [
+      "#ff0201"
+    ],
+    "mame/mk4": [
+      "#ff3900",
+      "#ffe502"
+    ],
+    "mame/mkla4": [
+      "#ffde1c"
+    ],
+    "mame/mmatrix": [
+      "#ff1c00"
+    ],
+    "mame/mmpork": [
+      "#ff6b00"
+    ],
+    "mame/monsterb": [
+      "#ff262c",
+      "#ffee00"
+    ],
+    "mame/moo": [
+      "#fff402"
+    ],
+    "mame/moonwar": [
+      "#ff7f26"
+    ],
+    "mame/motos": [
+      "#2644ff",
+      "#ff2634"
+    ],
+    "mame/mpang": [
+      "#3526ff"
+    ],
+    "mame/mpatrol": [
+      "#ff0200",
+      "#fffc00"
+    ],
+    "mame/mrdo": [
+      "#ff2491",
+      "#26d4ff"
+    ],
+    "mame/msh": [
+      "#ff6b14"
+    ],
+    "mame/mshvsf": [
+      "#2697ff",
+      "#ffff15"
+    ],
+    "mame/mslug": [
+      "#ff1600"
+    ],
+    "mame/mslug2": [
+      "#ff1900",
+      "#00b7ff"
+    ],
+    "mame/mslug3": [
+      "#ff0000"
+    ],
+    "mame/mslug4": [
+      "#ff0000"
+    ],
+    "mame/mslug5": [
+      "#ff0000"
+    ],
+    "mame/mslugx": [
+      "#ff470e"
+    ],
+    "mame/mspacman": [
+      "#ffff00",
+      "#ff00aa"
+    ],
+    "mame/msword": [
+      "#c000ff"
+    ],
+    "mame/mtrap": [
+      "#ffff26",
+      "#ff0000"
+    ],
+    "mame/mtwins": [
+      "#ff2e25",
+      "#2673ff"
+    ],
+    "mame/mushisam": [
+      "#ff8026"
+    ],
+    "mame/mustache": [
+      "#ff2626"
+    ],
+    "mame/mutantf": [
+      "#1597ff"
+    ],
+    "mame/mutnat": [
+      "#ff7026"
+    ],
+    "mame/mvsc": [
+      "#ff0000",
+      "#0000ff"
+    ],
+    "mame/mwalk": [
+      "#ffc718"
+    ],
+    "mame/mystwarr": [
+      "#ff0b06"
+    ],
+    "mame/nam1975": [
+      "#268bff",
+      "#ff6726"
+    ],
+    "mame/narc": [
+      "#ff0f11"
+    ],
+    "mame/nbahangt": [
+      "#ffb526",
+      "#5400ff"
+    ],
+    "mame/nbajam": [
+      "#ff2626",
+      "#0567ff"
+    ],
+    "mame/nbajamte": [
+      "#ff2626",
+      "#0567ff"
+    ],
+    "mame/nbamht": [
+      "#ffff00",
+      "#1b4eff"
+    ],
+    "mame/ncombat": [
+      "#ff9b26"
+    ],
+    "mame/nemesis": [
+      "#ff0100",
+      "#268fff"
+    ],
+    "mame/nemo": [
+      "#ffd507",
+      "#2696ff"
+    ],
+    "mame/neobombe": [
+      "#ff2c00",
+      "#fff30d"
+    ],
+    "mame/neodrift": [
+      "#0037ff",
+      "#ffc926"
+    ],
+    "mame/neogeo": [
+      "#ff0000"
+    ],
+    "mame/nibbler": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/nightstr": [
+      "#003dff"
+    ],
+    "mame/ninjakd2": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/ninjamas": [
+      "#ff3623"
+    ],
+    "mame/ninjaw": [
+      "#ff3526",
+      "#2698ff"
+    ],
+    "mame/nrallyx": [
+      "#ff6115",
+      "#0000ff"
+    ],
+    "mame/nslasher": [
+      "#ff060c"
+    ],
+    "mame/nspirit": [
+      "#ff361d"
+    ],
+    "mame/offroad": [
+      "#ffff26"
+    ],
+    "mame/openice": [
+      "#ff2636"
+    ],
+    "mame/opwolf": [
+      "#ff0000"
+    ],
+    "mame/opwolf3": [
+      "#ff0000"
+    ],
+    "mame/outrun": [
+      "#ff4f00",
+      "#2687ff"
+    ],
+    "mame/outzone": [
+      "#ff1f0c"
+    ],
+    "mame/pacland": [
+      "#ffda00"
+    ],
     "mame/pacman": [
       "#ffff00",
       "#2121ff"
+    ],
+    "mame/pacmania": [
+      "#ffff15",
+      "#ff3200"
+    ],
+    "mame/pacnpal": [
+      "#ffff00"
+    ],
+    "mame/pacplus": [
+      "#ffff00"
+    ],
+    "mame/pang": [
+      "#ff0000",
+      "#ffff01"
     ],
     "mame/paperboy": [
       "#ff2020",
       "#ffd700"
     ],
+    "mame/parodius": [
+      "#0000ff",
+      "#ffff00"
+    ],
+    "mame/pbobble": [
+      "#ff4800"
+    ],
+    "mame/pbobble2": [
+      "#267dff",
+      "#26ff51"
+    ],
+    "mame/pengo": [
+      "#ff111d"
+    ],
+    "mame/pepper2": [
+      "#264bff"
+    ],
+    "mame/pfghtj": [
+      "#3126ff",
+      "#ffa426"
+    ],
+    "mame/phoenix": [
+      "#adff00"
+    ],
+    "mame/phozon": [
+      "#5aff11",
+      "#ff5826"
+    ],
+    "mame/pinkswts": [
+      "#ff1aed"
+    ],
+    "mame/pitfall2": [
+      "#ffae00"
+    ],
+    "mame/pleiads": [
+      "#ffda24"
+    ],
+    "mame/pnickj": [
+      "#ff771c",
+      "#ff26fc"
+    ],
+    "mame/polepos": [
+      "#ff5400",
+      "#0099ff"
+    ],
+    "mame/polepos2": [
+      "#0097ff",
+      "#ffff00"
+    ],
+    "mame/pooyan": [
+      "#ff0000",
+      "#e2ff00"
+    ],
+    "mame/popeye": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/ppmast93": [
+      "#ff0000"
+    ],
+    "mame/prmrsocr": [
+      "#ffff00"
+    ],
+    "mame/progear": [
+      "#ffc200",
+      "#ff0000"
+    ],
+    "mame/pulsar": [
+      "#ff0000",
+      "#ff00ff"
+    ],
+    "mame/pulstar": [
+      "#ff3b00"
+    ],
+    "mame/punchout": [
+      "#ff1300"
+    ],
     "mame/punisher": [
       "#ff0000",
       "white"
+    ],
+    "mame/punkshot": [
+      "#ff2101",
+      "#2699ff"
+    ],
+    "mame/puzzledp": [
+      "#ff5b11",
+      "#0aff07"
+    ],
+    "mame/qad": [
+      "#ff9e26"
     ],
     "mame/qbert": [
       "#ff8000",
       "#8000ff"
     ],
+    "mame/qix": [
+      "#26e6ff",
+      "#ff6826"
+    ],
+    "mame/ragnagrd": [
+      "#ff1e06"
+    ],
+    "mame/raiden": [
+      "#ff6f00"
+    ],
+    "mame/raiden2": [
+      "#266cff"
+    ],
+    "mame/rallyx": [
+      "#fff626",
+      "#2626ff"
+    ],
+    "mame/rampage": [
+      "#ffff00"
+    ],
+    "mame/rastan": [
+      "#ffd825"
+    ],
+    "mame/rastan2": [
+      "#16c8ff",
+      "#ff0401"
+    ],
+    "mame/rbff1": [
+      "#ff2912"
+    ],
+    "mame/rbff2": [
+      "#0006ff",
+      "#ff0000"
+    ],
+    "mame/rbffspec": [
+      "#ff0f00"
+    ],
+    "mame/rbisland": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/rdft": [
+      "#ffb626"
+    ],
+    "mame/rdft2": [
+      "#ff0b04"
+    ],
+    "mame/redbaron": [
+      "#ff2500"
+    ],
+    "mame/redearth": [
+      "#2674ff",
+      "#ff7d26"
+    ],
+    "mame/revx": [
+      "#ffb726"
+    ],
+    "mame/ringdest": [
+      "#06ff70",
+      "#abff0f"
+    ],
+    "mame/ripoff": [
+      "#ffec0b"
+    ],
+    "mame/rmpgwt": [
+      "#ffff00",
+      "#ff1700"
+    ],
+    "mame/roadf": [
+      "#ff2c00"
+    ],
+    "mame/robocop": [
+      "#ff0000"
+    ],
+    "mame/robocop2": [
+      "#ff0000"
+    ],
+    "mame/robotron": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/rockman2j": [
+      "#ff0100",
+      "#0000ff"
+    ],
+    "mame/rocnrope": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/rohga": [
+      "#ffd826"
+    ],
+    "mame/rotd": [
+      "#ff0706"
+    ],
+    "mame/rtype": [
+      "#b400ff",
+      "#ff5516"
+    ],
+    "mame/rtype2": [
+      "#2676ff"
+    ],
+    "mame/rtypeleo": [
+      "#2676ff",
+      "#ff9226"
+    ],
+    "mame/rushcrsh": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/rygar": [
+      "#ff4600",
+      "#266cff"
+    ],
+    "mame/s1945": [
+      "#267dff",
+      "#ff0000"
+    ],
+    "mame/s1945ii": [
+      "#2699ff",
+      "#ff0000"
+    ],
+    "mame/s1945iii": [
+      "#ff6001",
+      "#267eff"
+    ],
+    "mame/safari": [
+      "#ff0000"
+    ],
+    "mame/salamand": [
+      "#ff4009"
+    ],
+    "mame/samesame": [
+      "#ff5826"
+    ],
+    "mame/samsho": [
+      "#ff2800"
+    ],
+    "mame/samsho2": [
+      "#ff1100"
+    ],
+    "mame/samsho3": [
+      "#ff2200"
+    ],
+    "mame/samsho4": [
+      "#ff9e09"
+    ],
+    "mame/samsho5": [
+      "#6700ff",
+      "#ffd308"
+    ],
+    "mame/samurai": [
+      "#ffff00"
+    ],
+    "mame/satansat": [
+      "#00ffff",
+      "#0100ff"
+    ],
+    "mame/sbasketb": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "mame/scramble": [
+      "#ff0000"
+    ],
+    "mame/sectionz": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/sengoku": [
+      "#ff0000"
+    ],
+    "mame/sengoku2": [
+      "#ff1802"
+    ],
+    "mame/sengoku3": [
+      "#ff0211",
+      "#0044ff"
+    ],
+    "mame/sengokuh": [
+      "#ff0000"
+    ],
+    "mame/sexyparo": [
+      "#ff0602",
+      "#ffff00"
+    ],
+    "mame/sf2": [
+      "#ff1900",
+      "#fff126"
+    ],
+    "mame/sf2ce": [
+      "#2682ff",
+      "#fcff26"
+    ],
+    "mame/sf2hf": [
+      "#0087ff",
+      "#0fff00"
+    ],
+    "mame/sfa": [
+      "#ff0000",
+      "#2700ff"
+    ],
+    "mame/sfa2": [
+      "#ff0000",
+      "#2700ff"
+    ],
+    "mame/sfa3": [
+      "#ff0000"
+    ],
+    "mame/sfiii": [
+      "#ff3c19"
+    ],
+    "mame/sfiii2": [
+      "#ff2710",
+      "#ff00da"
+    ],
+    "mame/sfiii3": [
+      "#ff0500",
+      "#ffdc00"
+    ],
+    "mame/sfrush": [
+      "#ff26fe",
+      "#ffff00"
+    ],
+    "mame/sgemf": [
+      "#263aff",
+      "#ff8b26"
+    ],
+    "mame/sharrier": [
+      "#23a0ff"
+    ],
+    "mame/shimpact": [
+      "#ff1e09"
+    ],
+    "mame/shinobi": [
+      "#ff0000"
+    ],
+    "mame/shocktr2": [
+      "#ff0000"
+    ],
+    "mame/shocktro": [
+      "#ff0000"
+    ],
+    "mame/shootout": [
+      "#ffe10f",
+      "#ff1104"
+    ],
+    "mame/sidearms": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/silkworm": [
+      "#26d5ff"
+    ],
+    "mame/simpsons": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/sindbadm": [
+      "#ff05ff"
+    ],
+    "mame/sinistar": [
+      "#ff0000"
+    ],
+    "mame/skykid": [
+      "#0000ff"
+    ],
+    "mame/skyskipr": [
+      "#ff0d00"
+    ],
+    "mame/slammast": [
+      "#ffd406"
+    ],
+    "mame/slapfigh": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/smashtv": [
+      "#ff0502"
+    ],
+    "mame/snowbro2": [
+      "#ff0000",
+      "#05feff"
+    ],
+    "mame/snowbros": [
+      "#ff0000",
+      "#05feff"
+    ],
+    "mame/solarq": [
+      "#ff0000",
+      "#0000ff"
+    ],
+    "mame/soldivid": [
+      "#ff0000"
+    ],
+    "mame/solomon": [
+      "#ff9418"
+    ],
+    "mame/solvalou": [
+      "#0000ff"
+    ],
+    "mame/sonic": [
+      "#ff0000"
+    ],
+    "mame/sonicbom": [
+      "#ffff00"
+    ],
+    "mame/sonicwi2": [
+      "#0000ff"
+    ],
+    "mame/sonicwi3": [
+      "#0000ff"
+    ],
+    "mame/sonson": [
+      "#ff2638"
+    ],
+    "mame/sotsugyo": [
+      "#ff0000",
+      "#ff00ff"
+    ],
+    "mame/spacduel": [
+      "#0d87ff"
+    ],
+    "mame/spacefb": [
+      "#ffbd26"
+    ],
+    "mame/spacfury": [
+      "#ffb424"
+    ],
+    "mame/spang": [
+      "#265aff",
+      "#ffee0c"
+    ],
+    "mame/spelunkr": [
+      "#ff8c1b",
+      "#1554ff"
+    ],
+    "mame/spf2t": [
+      "#ff2673"
+    ],
+    "mame/spidman": [
+      "#ffff00"
+    ],
+    "mame/spnchout": [
+      "#ff0000",
+      "#0065ff"
+    ],
+    "mame/spyhunt": [
+      "#ff0b00",
+      "#ffd900"
+    ],
+    "mame/srumbler": [
+      "#ff2626",
+      "#2692ff"
+    ],
+    "mame/ssanchan": [
+      "#ff267d",
+      "#26c8ff"
+    ],
+    "mame/ssf2": [
+      "#ff2300"
+    ],
+    "mame/ssf2t": [
+      "#ff2d00"
+    ],
+    "mame/ssideki": [
+      "#6cff00"
+    ],
+    "mame/ssideki4": [
+      "#ff270c"
+    ],
+    "mame/ssriders": [
+      "#ff0000",
+      "#ffd300"
+    ],
+    "mame/sstriker": [
+      "#ff2200",
+      "#0016ff"
+    ],
+    "mame/starcas": [
+      "#fffa26"
+    ],
+    "mame/starforc": [
+      "#ff7826"
+    ],
+    "mame/stargate": [
+      "#ff6f0e"
+    ],
+    "mame/startrek": [
+      "#ff00ff",
+      "#ff0000"
+    ],
+    "mame/starwars": [
+      "#ffda00",
+      "#ff0000"
+    ],
+    "mame/strider": [
+      "#ffff00"
+    ],
+    "mame/strkforc": [
+      "#ff0000"
+    ],
+    "mame/subroc3d": [
+      "#fffd01",
+      "#ff0a00"
+    ],
+    "mame/superpac": [
+      "#ffda24",
+      "#4800ff"
+    ],
+    "mame/svc": [
+      "#0ac3ff",
+      "#0000ff"
+    ],
+    "mame/szaxxon": [
+      "#ff0000",
+      "#0054ff"
+    ],
+    "mame/tacscan": [
+      "#ff3b26",
+      "#26d1ff"
+    ],
+    "mame/tactcian": [
+      "#0025ff"
+    ],
+    "mame/tailg": [
+      "#ffac26"
+    ],
+    "mame/tapper": [
+      "#ff0000"
+    ],
+    "mame/tehkanwc": [
+      "#ff1710",
+      "#1c68ff"
+    ],
+    "mame/tekken3": [
+      "#ffc326"
+    ],
+    "mame/tempest": [
+      "#ff1e0c"
+    ],
+    "mame/tengai": [
+      "#ff0000"
+    ],
+    "mame/term2": [
+      "#ff0000"
+    ],
+    "mame/tetris": [
+      "#ffa326"
+    ],
+    "mame/tetrisp": [
+      "#ffc50a"
+    ],
+    "mame/thndblst": [
+      "#ff620b"
+    ],
+    "mame/thndrx2": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/thunderx": [
+      "#ff0000"
+    ],
+    "mame/tigerh": [
+      "#ff0000"
+    ],
     "mame/timekill": [
       "#ff0000",
       "#00c000"
     ],
+    "mame/timeplt": [
+      "#ffde00",
+      "#ff0503"
+    ],
+    "mame/tmht": [
+      "#a6ff26",
+      "#ff0000"
+    ],
+    "mame/tmnt": [
+      "#a8ff26",
+      "#ff0000"
+    ],
     "mame/tmnt2": [
       "#3cb043",
       "#8000ff"
+    ],
+    "mame/toki": [
+      "#ffe326"
+    ],
+    "mame/topgunr": [
+      "#ff0000"
+    ],
+    "mame/totcarn": [
+      "#ff0000",
+      "#ffff00"
+    ],
+    "mame/toypop": [
+      "#ffff00",
+      "#ff0400"
+    ],
+    "mame/trackfld": [
+      "#ff0000",
+      "#0000ff"
+    ],
+    "mame/troangel": [
+      "#ff0000"
+    ],
+    "mame/trog": [
+      "#ff0000"
+    ],
+    "mame/trojan": [
+      "#ff0d02"
+    ],
+    "mame/tron": [
+      "#2424ff",
+      "#ff263b"
+    ],
+    "mame/tron2": [
+      "#ff7200",
+      "#00cbff"
+    ],
+    "mame/truxton": [
+      "#ff560e"
+    ],
+    "mame/tumblep": [
+      "#0000ff",
+      "#05fdff"
+    ],
+    "mame/turbo": [
+      "#ff0d10",
+      "#fbff1d"
+    ],
+    "mame/turfmast": [
+      "#ff5d00"
+    ],
+    "mame/tutankhm": [
+      "#ff0d00"
+    ],
+    "mame/twinbee": [
+      "#8126ff",
+      "#ff26bc"
+    ],
+    "mame/twinspri": [
+      "#ff6900",
+      "#a600ff"
+    ],
+    "mame/uccops": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/umk3": [
+      "#ff2b00"
+    ],
+    "mame/undoukai": [
+      "#ffb213"
+    ],
+    "mame/upndown": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "mame/vanguard": [
+      "#ffdf26"
+    ],
+    "mame/varth": [
+      "#ff0101"
+    ],
+    "mame/vendetta": [
+      "#ff0a0a"
+    ],
+    "mame/venture": [
+      "#63ff15",
+      "#ff0000"
+    ],
+    "mame/vf": [
+      "#ffda00"
+    ],
+    "mame/vfive": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/viewpoin": [
+      "#1252ff"
+    ],
+    "mame/vigilant": [
+      "#ff0000"
+    ],
+    "mame/vimana": [
+      "#ffbc26"
+    ],
+    "mame/viostorm": [
+      "#ff9500"
+    ],
+    "mame/viprp1": [
+      "#268aff",
+      "#fff126"
+    ],
+    "mame/vsav": [
+      "#ff2d26"
+    ],
+    "mame/vulgus": [
+      "#06fdff"
+    ],
+    "mame/wakuwak7": [
+      "#ff121b",
+      "#ffed16"
+    ],
+    "mame/wardner": [
+      "#ff3425"
+    ],
+    "mame/warrior": [
+      "#ff2803",
+      "#18c2ff"
+    ],
+    "mame/warriorb": [
+      "#ff0000"
+    ],
+    "mame/wb3": [
+      "#ff361a",
+      "#ffdc14"
+    ],
+    "mame/wbeachvl": [
+      "#26ff45",
+      "#4926ff"
+    ],
+    "mame/wbml": [
+      "#067eff",
+      "#ff2203"
+    ],
+    "mame/wboy": [
+      "#ff1715",
+      "#1c95ff"
+    ],
+    "mame/wboy2": [
+      "#ff0000",
+      "#00ffff"
+    ],
+    "mame/wc90": [
+      "#ff3a1a",
+      "#e8ff26"
+    ],
+    "mame/wecleman": [
+      "#ff0000"
+    ],
+    "mame/wg3dh": [
+      "#ff2915",
+      "#4b19ff"
+    ],
+    "mame/wh1": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/whp": [
+      "#ff131b"
+    ],
+    "mame/willow": [
+      "#ff0000",
+      "#02ffff"
+    ],
+    "mame/wiz": [
+      "#ffb712"
+    ],
+    "mame/wolffang": [
+      "#7eff26",
+      "#ff5a26"
+    ],
+    "mame/wwfmania": [
+      "#ff8809"
+    ],
+    "mame/wwfsstar": [
+      "#ff8f26",
+      "#26bbff"
+    ],
+    "mame/wwfwfest": [
+      "#177aff",
+      "#ffc107"
+    ],
+    "mame/xevios": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "mame/xevious": [
+      "#ff0000",
+      "#2629ff"
+    ],
+    "mame/xexex": [
+      "#ffae00"
+    ],
+    "mame/xmen": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/xmen6p": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/xmultipl": [
+      "#1c3fff"
+    ],
+    "mame/xmvsf": [
+      "#ff0003",
+      "#ffe126"
+    ],
+    "mame/yanchamr": [
+      "#ff2102"
+    ],
+    "mame/yiear": [
+      "#ffff00",
+      "#ff0000"
+    ],
+    "mame/zaxxon": [
+      "#007fff",
+      "#ff0024"
+    ],
+    "mame/zektor": [
+      "#ff911a"
+    ],
+    "mame/zerowing": [
+      "#fff900",
+      "#6100ff"
     ]
   },
   "consoles": {
