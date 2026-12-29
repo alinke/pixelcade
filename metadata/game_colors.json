@@ -1,0 +1,611 @@
+{
+  "_about": "A game's (or console's) colors for Smart Lights and Pulse's strip effects, read by pixelweb (server/game_colors.go). Keys: games \"<console>/<rom>\" in lower case (arcade games may use mame/<rom>), consoles by folder name. One or two colors: \"#rrggbb\" or \"white\". Games not listed take their marquee's colors.",
+  "games": {
+    "mame/1942": [
+      "#ffd700",
+      "#ff0000"
+    ],
+    "mame/centiped": [
+      "#00cc00",
+      "#ff8000"
+    ],
+    "mame/commando": [
+      "#ffff00",
+      "#4c8c2b"
+    ],
+    "mame/ddragon": [
+      "#ffaa00",
+      "#00a040"
+    ],
+    "mame/dkong": [
+      "#ff0000",
+      "#0060ff"
+    ],
+    "mame/dkong3": [
+      "#ff0000",
+      "#00b080"
+    ],
+    "mame/dotron": [
+      "#00a0ff",
+      "#ff0000"
+    ],
+    "mame/frogger": [
+      "#00d000",
+      "#ffff00"
+    ],
+    "mame/invaders": [
+      "#00ff00",
+      "#ff2020"
+    ],
+    "mame/joust": [
+      "#ffff00",
+      "#00a0ff"
+    ],
+    "mame/mario": [
+      "#ff0000",
+      "#00b000"
+    ],
+    "mame/mk": [
+      "#ffcc00",
+      "#00a040"
+    ],
+    "mame/pacman": [
+      "#ffff00",
+      "#2121ff"
+    ],
+    "mame/paperboy": [
+      "#ff2020",
+      "#ffd700"
+    ],
+    "mame/punisher": [
+      "#ff0000",
+      "white"
+    ],
+    "mame/qbert": [
+      "#ff8000",
+      "#8000ff"
+    ],
+    "mame/timekill": [
+      "#ff0000",
+      "#00c000"
+    ],
+    "mame/tmnt2": [
+      "#3cb043",
+      "#8000ff"
+    ]
+  },
+  "consoles": {
+    "3do": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "american_laser_games": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "amiga": [
+      "#e2231a",
+      "#0055a5"
+    ],
+    "amstrad_gx4000": [
+      "#e2231a",
+      "#0072bc"
+    ],
+    "amstradcpc": [
+      "#e2231a",
+      "#00a651"
+    ],
+    "apple2": [
+      "#61bb46",
+      "#fdb827"
+    ],
+    "atari2600": [
+      "#d2691e",
+      "#ff4500"
+    ],
+    "atari5200": [
+      "#c0c0c0",
+      "#0050a0"
+    ],
+    "atari7800": [
+      "#e4002b",
+      "#1a1a8c"
+    ],
+    "atari800": [
+      "#d2691e",
+      "#e4002b"
+    ],
+    "atari_st": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "atarijaguar": [
+      "#e4002b",
+      "#00a651"
+    ],
+    "atarilynx": [
+      "#ff6600",
+      "#ffcc00"
+    ],
+    "bally_astrocade": [
+      "#ff6600",
+      "#ffcc00"
+    ],
+    "c64": [
+      "#6c5eb5",
+      "#e4002b"
+    ],
+    "capcom_play_system": [
+      "#0050ff",
+      "#ffcc00"
+    ],
+    "capcom_play_system_ii": [
+      "#0050ff",
+      "#ffcc00"
+    ],
+    "capcom_play_system_iii": [
+      "#0050ff",
+      "#ffcc00"
+    ],
+    "casio_pv-1000": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "cave": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "coleco": [
+      "#0050a0",
+      "#ff6600"
+    ],
+    "commodore_cdtv": [
+      "#6c5eb5",
+      "#e4002b"
+    ],
+    "commodore_vic_20": [
+      "#6c5eb5",
+      "#e4002b"
+    ],
+    "daphne": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "daphne_singe": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "dos": [
+      "#00a2e8",
+      "#c0c0c0"
+    ],
+    "dreamcast": [
+      "#ff6600",
+      "#0072bc"
+    ],
+    "driving_games": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "emerson_arcadia_2001": [
+      "#c0c0c0",
+      "#e4002b"
+    ],
+    "entex_adventure_vision": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "fba": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "fds": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "fujitsu_fm_towns": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "futurepinball": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "gamegear": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "gamepark_gp32": [
+      "#0050a0",
+      "#c0c0c0"
+    ],
+    "gb": [
+      "#8bac0f",
+      "#306230"
+    ],
+    "gba": [
+      "#5a2d91",
+      "#3b5ba5"
+    ],
+    "gbc": [
+      "#ffcc00",
+      "#7b2fbe"
+    ],
+    "genesis": [
+      "#0060a8",
+      "#e4002b"
+    ],
+    "gun_games": [
+      "#e4002b",
+      "#ff6600"
+    ],
+    "gun_games_(sinden)": [
+      "#e4002b",
+      "#ff6600"
+    ],
+    "intellivision": [
+      "#d4a017",
+      "#5c3a1e"
+    ],
+    "interton_electronic_vc_4000": [
+      "#ff6600",
+      "#c0c0c0"
+    ],
+    "macintosh": [
+      "#61bb46",
+      "#fdb827"
+    ],
+    "magnavox_odyssey_2": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "mame": [
+      "#e4002b",
+      "#0050ff"
+    ],
+    "mastersystem": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "mattel_aquarius": [
+      "#0050a0",
+      "#c0c0c0"
+    ],
+    "megadrive": [
+      "#0060a8",
+      "#e4002b"
+    ],
+    "megaduck": [
+      "#ffcc00",
+      "#0050a0"
+    ],
+    "mgt_sam_coupe": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "microsoft_ms-dos": [
+      "#00a2e8",
+      "#c0c0c0"
+    ],
+    "microsoft_msx2": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "microsoft_xbox": [
+      "#107c10",
+      "#7cba00"
+    ],
+    "msx": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "mugen": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "n64": [
+      "#e4002b",
+      "#00a651"
+    ],
+    "nds": [
+      "#c0c0c0",
+      "#e4002b"
+    ],
+    "nec_pc_engine-cd": [
+      "#ff6600",
+      "#e4002b"
+    ],
+    "nec_pc_fx": [
+      "#ff6600",
+      "#e4002b"
+    ],
+    "nec_supergrafx": [
+      "#ff6600",
+      "#e4002b"
+    ],
+    "nec_turbografx-16": [
+      "#ff6600",
+      "#000080"
+    ],
+    "nec_turbografx_cd": [
+      "#ff6600",
+      "#000080"
+    ],
+    "neogeo": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "nes": [
+      "#e4002b",
+      "#c0c0c0"
+    ],
+    "ngp": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "ngpc": [
+      "#0050a0",
+      "#ffcc00"
+    ],
+    "nintendo_3ds": [
+      "#ce181e",
+      "#00a2e8"
+    ],
+    "nintendo_arcade_systems": [
+      "#e4002b",
+      "#c0c0c0"
+    ],
+    "nintendo_ds": [
+      "#c0c0c0",
+      "#e4002b"
+    ],
+    "nintendo_famicom": [
+      "#b22222",
+      "#d4af37"
+    ],
+    "nintendo_famicom_disk_system": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "nintendo_gamecube": [
+      "#6a5acd",
+      "#4b0082"
+    ],
+    "nintendo_pokemon_mini": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "nintendo_satellaview": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "nintendo_sufami_turbo": [
+      "#ffcc00",
+      "#0050a0"
+    ],
+    "nintendo_super_famicom": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "nintendo_switch": [
+      "#e60012",
+      "#00c3e3"
+    ],
+    "nintendo_wii": [
+      "#00a2e8",
+      "#c0c0c0"
+    ],
+    "nintendo_wii_u": [
+      "#00a2e8",
+      "#c0c0c0"
+    ],
+    "odyssey": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "openbor": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "pc": [
+      "#00a2e8",
+      "#c0c0c0"
+    ],
+    "pcengine": [
+      "#ff6600",
+      "#e4002b"
+    ],
+    "philips_cd-i": [
+      "#0050a0",
+      "#ffcc00"
+    ],
+    "pinball": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "pinball_fx": [
+      "#ff6600",
+      "#ffcc00"
+    ],
+    "pinball_fx2": [
+      "#ff6600",
+      "#ffcc00"
+    ],
+    "pinball_fx3": [
+      "#ff6600",
+      "#ffcc00"
+    ],
+    "pinball_m": [
+      "#ff6600",
+      "#ffcc00"
+    ],
+    "ps2": [
+      "#00439c",
+      "#0070d1"
+    ],
+    "psp": [
+      "#0070d1",
+      "#c0c0c0"
+    ],
+    "psx": [
+      "#0070d1",
+      "#e4002b"
+    ],
+    "sammy_atomiswave": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "saturn": [
+      "#0050a0",
+      "#c0c0c0"
+    ],
+    "scummvm": [
+      "#00a651",
+      "#ffcc00"
+    ],
+    "sega32x": [
+      "#e4002b",
+      "#ffcc00"
+    ],
+    "sega_model_2": [
+      "#0060a8",
+      "#e4002b"
+    ],
+    "sega_model_3": [
+      "#0060a8",
+      "#e4002b"
+    ],
+    "sega_naomi": [
+      "#0060a8",
+      "#ff6600"
+    ],
+    "sega_pico": [
+      "#ffcc00",
+      "#00a2e8"
+    ],
+    "sega_saturn": [
+      "#0050a0",
+      "#c0c0c0"
+    ],
+    "sega_sc_3000": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "sega_sg-1000": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "sega_st-v": [
+      "#0060a8",
+      "#ffcc00"
+    ],
+    "sega_triforce": [
+      "#6a5acd",
+      "#0060a8"
+    ],
+    "segacd": [
+      "#0060a8",
+      "#e4002b"
+    ],
+    "sg-1000": [
+      "#e4002b",
+      "#0050a0"
+    ],
+    "sinclair_zx81": [
+      "#e4002b",
+      "#c0c0c0"
+    ],
+    "snes": [
+      "#5c3c92",
+      "#a69fc9"
+    ],
+    "snk_classics": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "snk_neo_geo_aes": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "snk_neo_geo_cd": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "snk_neo_geo_mvs": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "snk_neo_geo_pocket": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "sony_playstation_3": [
+      "#0070d1",
+      "#00439c"
+    ],
+    "sony_playstation_minis": [
+      "#0070d1",
+      "#e4002b"
+    ],
+    "sony_pocketstation": [
+      "#0070d1",
+      "#c0c0c0"
+    ],
+    "steam": [
+      "#1b2838",
+      "#66c0f4"
+    ],
+    "supergrafx": [
+      "#ff6600",
+      "#e4002b"
+    ],
+    "taito_type_x": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "teknoparrot": [
+      "#00a651",
+      "#ffcc00"
+    ],
+    "ti99": [
+      "#c0c0c0",
+      "#e4002b"
+    ],
+    "vectrex": [
+      "#00bfff",
+      "#e4002b"
+    ],
+    "virtualboy": [
+      "#ff0000",
+      "#8b0000"
+    ],
+    "visualpinball": [
+      "#ffcc00",
+      "#e4002b"
+    ],
+    "watara_supervision": [
+      "#00a651",
+      "#c0c0c0"
+    ],
+    "windows": [
+      "#0078d4",
+      "#7cba00"
+    ],
+    "wonderswan": [
+      "#0050a0",
+      "#c0c0c0"
+    ],
+    "wonderswancolor": [
+      "#00a2e8",
+      "#ff6600"
+    ],
+    "zinc": [
+      "#0050a0",
+      "#e4002b"
+    ],
+    "zxspectrum": [
+      "#e4002b",
+      "#ffcc00"
+    ]
+  }
+}
