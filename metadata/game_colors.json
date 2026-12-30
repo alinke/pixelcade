@@ -76,8 +76,8 @@
       "#ff1300"
     ],
     "mame/arkanoid": [
-      "#ff0000",
-      "#0000ff"
+      "#0000ff",
+      "#ff0000"
     ],
     "mame/armora": [
       "#fff300"
@@ -1081,8 +1081,8 @@
       "#ff470e"
     ],
     "mame/mspacman": [
-      "#ffff00",
-      "#ff00aa"
+      "#ff00aa",
+      "#ffff00"
     ],
     "mame/msword": [
       "#c000ff"
@@ -1517,8 +1517,8 @@
       "#ffff00"
     ],
     "mame/sf2": [
-      "#ff1900",
-      "#fff126"
+      "#ffff00",
+      "#ff00aa"
     ],
     "mame/sf2ce": [
       "#2682ff",
@@ -1844,7 +1844,7 @@
       "#ff0d02"
     ],
     "mame/tron": [
-      "#2424ff",
+      "#00ffff",
       "#ff263b"
     ],
     "mame/tron2": [
